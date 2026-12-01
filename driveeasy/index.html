@@ -34,7 +34,7 @@
             <a href="cars.html" class="btn btn-yellow">Explore our cars</a>
           </div>
           <div class="hero-image">
-            <img src="images/car-hero.svg" alt="Orange city car">
+            <img src="images/i20.jpg" alt="Orange city car">
           </div>
         </div>
 
@@ -179,17 +179,14 @@
             <li>&#10003; Unlimited mileage on every car</li>
             <li>&#10003; Support available 24/7</li>
           </ul>
-          <a href="#"><b>Watch our 90-second guide</b></a>
+          <a href="#how-video" onclick="document.getElementById('how-video').play()"><b>Watch our 90-second guide</b></a>
         </div>
 
         <div class="video-box">
-          <div class="play"></div>
-          <p>How it works / Video preview</p>
-          <div class="video-bar">
-            <span>0:00</span>
-            <div class="progress"></div>
-            <span>1:30</span>
-          </div>
+          <video id="how-video" controls playsinline preload="metadata" poster="images/video-poster.jpg" style="width:100%;height:100%;border-radius:16px;object-fit:contain;background:#1b2333;">
+            <source src="how-it-works.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
         </div>
       </div>
     </section>
