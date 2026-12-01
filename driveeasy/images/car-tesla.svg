@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" role="img" aria-label="Blue electric car">
+  <ellipse cx="200" cy="162" rx="170" ry="8" fill="#000" opacity="0.12"/>
+  <path d="M30 122 L42 100 Q55 90 95 86 L140 56 Q160 44 200 44 L240 44 Q272 46 295 66 L322 88 Q366 92 372 108 L374 126 Q374 132 364 132 L36 132 Q28 132 30 122 Z" fill="#2a4fb5" stroke="#000" stroke-opacity="0.25" stroke-width="2"/>
+  <path d="M130 86 L158 58 L206 58 L206 86 Z" fill="#cfe3f2"/>
+  <path d="M214 58 L240 58 Q262 60 276 74 L290 86 L214 86 Z" fill="#cfe3f2"/>
+  <circle cx="105" cy="132" r="27" fill="#1d232d"/><circle cx="105" cy="132" r="12" fill="#c9ced6"/>
+  <circle cx="300" cy="132" r="27" fill="#1d232d"/><circle cx="300" cy="132" r="12" fill="#c9ced6"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" role="img" aria-label="Orange city car">
+  <ellipse cx="200" cy="162" rx="170" ry="8" fill="#000" opacity="0.3"/>
+  <path d="M30 120 L40 95 Q50 85 85 82 L130 50 Q145 40 175 40 L245 40 Q275 40 295 62 L320 85 Q365 88 372 105 L375 125 Q375 132 365 132 L35 132 Q28 132 30 120 Z" fill="#ff6a2b" stroke="#000" stroke-opacity="0.25" stroke-width="2"/>
+  <path d="M125 82 L150 54 L200 54 L200 82 Z" fill="#cfe3f2"/>
+  <path d="M208 54 L243 54 Q262 56 272 70 L285 82 L208 82 Z" fill="#cfe3f2"/>
+  <circle cx="105" cy="132" r="27" fill="#1d232d"/><circle cx="105" cy="132" r="12" fill="#c9ced6"/>
+  <circle cx="300" cy="132" r="27" fill="#1d232d"/><circle cx="300" cy="132" r="12" fill="#c9ced6"/>
+</svg>

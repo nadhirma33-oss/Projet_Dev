@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DriveEasy - Booking</title>
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">DriveEasy</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="cars.html">Our cars</a>
+        <a href="booking.html" class="active">Booking</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" id="user-chip">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb">Home / Booking</p>
+      <h1>Your journey, booked.</h1>
+      <p class="muted">Tell us a little about your trip. We'll take care of the rest.</p>
+      <p class="steps" id="steps"><b>01 Your details</b> &nbsp;&mdash;&nbsp; 02 Confirmation</p>
+    </div>
+  </section>
+
+  <main class="container main">
+    <div class="booking-layout">
+
+      <section class="form-box" id="form-box">
+        <h2>Rental details</h2>
+        <p class="hint">All fields are required.</p>
+
+        <form id="form-booking">
+          <div class="field">
+            <label for="car">Choose your car *</label>
+            <select id="car"></select>
+          </div>
+
+          <div class="field">
+            <label for="name">Customer name *</label>
+            <input type="text" id="name" placeholder="Enter your full name">
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number *</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number">
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="pickup-place">Pick-up location *</label>
+              <select id="pickup-place">
+                <option>Tunis-Carthage Airport</option>
+                <option>Tunis city centre</option>
+                <option>La Marsa</option>
+                <option>Hammamet</option>
+                <option>Sousse</option>
+                <option>Djerba Airport</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="return-place">Return location *</label>
+              <select id="return-place">
+                <option>Same as pick-up</option>
+                <option>Tunis-Carthage Airport</option>
+                <option>Tunis city centre</option>
+                <option>La Marsa</option>
+                <option>Hammamet</option>
+                <option>Sousse</option>
+                <option>Djerba Airport</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="pickup">Pick-up date *</label>
+              <input type="text" id="pickup" readonly>
+            </div>
+            <div class="field">
+              <label for="pickup-time">Pick-up time *</label>
+              <select id="pickup-time">
+                <option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>14:00</option><option>16:00</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="dropoff">Drop-off date *</label>
+              <input type="text" id="dropoff" readonly>
+            </div>
+            <div class="field">
+              <label for="dropoff-time">Drop-off time *</label>
+              <select id="dropoff-time">
+                <option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>14:00</option><option>16:00</option>
+              </select>
+            </div>
+          </div>
+
+          <p class="hint">The dates come from your search. <a href="index.html" class="edit-link">Change dates</a></p>
+
+          <div class="field">
+            <label class="check">
+              <input type="checkbox" required> I agree to the rental terms and privacy policy.
+            </label>
+          </div>
+
+          <p class="hint" id="booking-message"></p>
+
+          <button type="submit" class="btn btn-red btn-full">Confirm booking</button>
+          <p class="hint" style="margin-top: 12px;">No payment is collected at this step.</p>
+        </form>
+      </section>
+
+      <aside class="summary">
+        <h3>Your rental summary</h3>
+
+        <div class="summary-image">
+          <img src="images/car-corolla.svg" alt="Toyota Corolla" id="sum-image">
+        </div>
+
+        <h3 class="car-name" id="sum-name"></h3>
+        <p class="small-info" id="sum-details"></p>
+
+        <div class="summary-line"><span>Pick-up</span><span id="sum-pickup"></span></div>
+        <div class="summary-line"><span>Drop-off</span><span id="sum-dropoff"></span></div>
+        <div class="summary-line"><span id="sum-days"></span><span id="sum-line-total"></span></div>
+        <div class="summary-line"><span>Included mileage</span><span>Unlimited</span></div>
+
+        <div class="summary-total"><span>Estimated total</span><span id="sum-total"></span></div>
+
+        <p class="small-info">Optional extras and any local fees are confirmed at pick-up.</p>
+        <p class="help"><b>Need a hand? <a href="contact.html">Contact our team.</a></b></p>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-links">
+        <span class="logo">DriveEasy</span>
+        <a href="contact.html">Contact us</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Rental terms</a>
+        <a href="admin.html">Admin</a>
+      </div>
+      <p>&copy; 2026 DriveEasy</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="booking.js"></script>
+
+</body>
+</html>

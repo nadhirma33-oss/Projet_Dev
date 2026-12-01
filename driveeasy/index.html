@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DriveEasy - Home</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">DriveEasy</a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="cars.html">Our cars</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" id="user-chip">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+
+        <div class="hero-grid">
+          <div>
+            <p class="small-label">Your next journey starts here</p>
+            <h1>Less hassle.<br><span>More open road.</span></h1>
+            <p>Welcome to DriveEasy. Find the right car, book in minutes, and make every mile your own.</p>
+            <a href="cars.html" class="btn btn-yellow">Explore our cars</a>
+          </div>
+          <div class="hero-image">
+            <img src="images/car-hero.svg" alt="Orange city car">
+          </div>
+        </div>
+
+        <form class="search-card" id="search-form" action="cars.html">
+
+          <div class="search-grid">
+
+            <div class="field">
+              <label for="pickup-place">Place of pick-up</label>
+              <select id="pickup-place">
+                <option>Tunis-Carthage Airport</option>
+                <option>Tunis city centre</option>
+                <option>La Marsa</option>
+                <option>Hammamet</option>
+                <option>Sousse</option>
+                <option>Djerba Airport</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="return-place">Return location</label>
+              <select id="return-place">
+                <option>Same as pick-up</option>
+                <option>Tunis-Carthage Airport</option>
+                <option>Tunis city centre</option>
+                <option>La Marsa</option>
+                <option>Hammamet</option>
+                <option>Sousse</option>
+                <option>Djerba Airport</option>
+              </select>
+            </div>
+
+            <div class="dates" id="dates">
+
+              <div class="dates-summary" id="dates-summary">
+                <div class="field">
+                  <span class="label">Pick-up date and time</span>
+                  <div class="date-box" id="pickup-box">27 Nov, 10:00</div>
+                </div>
+                <div class="field">
+                  <span class="label">Return date and time</span>
+                  <div class="date-box" id="return-box">28 Nov, 10:00</div>
+                </div>
+              </div>
+
+              <div class="calendar-panel">
+                <div class="months">
+
+                  <div class="month">
+                    <h3>November 2026</h3>
+                    <div class="days">
+                      <span class="dow">M</span><span class="dow">T</span><span class="dow">W</span><span class="dow">T</span><span class="dow">F</span><span class="dow">S</span><span class="dow">S</span>
+
+                      <span></span><span></span><span></span><span></span><span></span><span></span><span class="day past">1</span>
+                      <span class="day past">2</span><span class="day past">3</span><span class="day past">4</span><span class="day past">5</span><span class="day past">6</span><span class="day past">7</span><span class="day past">8</span>
+                      <span class="day past">9</span><span class="day past">10</span><span class="day past">11</span><span class="day past">12</span><span class="day past">13</span><span class="day past">14</span><span class="day past">15</span>
+                      <span class="day past">16</span><span class="day past">17</span><span class="day past">18</span><span class="day past">19</span><span class="day past">20</span><span class="day past">21</span><span class="day past">22</span>
+                      <span class="day past">23</span><span class="day past">24</span><span class="day past">25</span><span class="day today">26</span><span class="day">27</span><span class="day">28</span><span class="day">29</span>
+                      <span class="day">30</span>
+                    </div>
+                  </div>
+
+                  <div class="month">
+                    <h3>December 2026</h3>
+                    <div class="days">
+                      <span class="dow">M</span><span class="dow">T</span><span class="dow">W</span><span class="dow">T</span><span class="dow">F</span><span class="dow">S</span><span class="dow">S</span>
+
+                      <span></span><span class="day">1</span><span class="day">2</span><span class="day">3</span><span class="day">4</span><span class="day">5</span><span class="day">6</span>
+                      <span class="day">7</span><span class="day">8</span><span class="day">9</span><span class="day">10</span><span class="day">11</span><span class="day">12</span><span class="day">13</span>
+                      <span class="day">14</span><span class="day">15</span><span class="day">16</span><span class="day">17</span><span class="day">18</span><span class="day">19</span><span class="day">20</span>
+                      <span class="day">21</span><span class="day">22</span><span class="day">23</span><span class="day">24</span><span class="day">25</span><span class="day">26</span><span class="day">27</span>
+                      <span class="day">28</span><span class="day">29</span><span class="day">30</span><span class="day">31</span>
+                    </div>
+                  </div>
+
+                </div>
+
+                <div class="calendar-footer">
+                  <div class="time-field">
+                    <label for="pickup-time">Pick-up time</label>
+                    <select id="pickup-time">
+                      <option>08:00</option><option>09:00</option><option selected>10:00</option><option>11:00</option><option>12:00</option><option>14:00</option><option>16:00</option>
+                    </select>
+                  </div>
+                  <div class="time-field">
+                    <label for="return-time">Return time</label>
+                    <select id="return-time">
+                      <option>08:00</option><option>09:00</option><option selected>10:00</option><option>11:00</option><option>12:00</option><option>14:00</option><option>16:00</option>
+                    </select>
+                  </div>
+                  <span class="duration" id="duration">Duration <b>1 day</b></span>
+                  <button type="button" class="btn btn-yellow" id="confirm-dates">Confirm dates</button>
+                </div>
+              </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-red search-btn">Search</button>
+          </div>
+
+          <div class="search-options">
+            <div class="inline-field">
+              <label for="vehicle-type">Vehicle type</label>
+              <select id="vehicle-type">
+                <option>All vehicle types</option>
+                <option>Economy</option>
+                <option>Compact</option>
+                <option>SUV</option>
+                <option>Electric</option>
+              </select>
+            </div>
+            <label class="check"><input type="checkbox" id="check-age" checked> Driver aged 25 or over</label>
+            <label class="check"><input type="checkbox" id="check-auto"> Automatic only</label>
+          </div>
+
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <h2>A car for every kind of trip</h2>
+            <p class="muted">Our most popular rides, ready when you are.</p>
+          </div>
+          <a href="cars.html"><b>View all cars &rarr;</b></a>
+        </div>
+
+        <div class="cards" id="featured-cars"></div>
+      </div>
+    </section>
+
+    <section class="how">
+      <div class="container how-grid">
+        <div>
+          <p class="small-label dark">Good to go in minutes</p>
+          <h2>See how DriveEasy works</h2>
+          <p class="muted">Choose your car, confirm your dates, and collect the keys. A simpler way to get moving.</p>
+          <ul class="benefits">
+            <li>&#10003; Free cancellation up to 48 hours before</li>
+            <li>&#10003; Unlimited mileage on every car</li>
+            <li>&#10003; Support available 24/7</li>
+          </ul>
+          <a href="#"><b>Watch our 90-second guide</b></a>
+        </div>
+
+        <div class="video-box">
+          <div class="play"></div>
+          <p>How it works / Video preview</p>
+          <div class="video-bar">
+            <span>0:00</span>
+            <div class="progress"></div>
+            <span>1:30</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide">
+      <div class="container guide-content">
+        <div>
+          <h2>All the details, in one place.</h2>
+          <p class="muted">Vehicle guide, rental policies, and useful tips for your journey.</p>
+        </div>
+        <div class="guide-download">
+          <a href="rental-guide.pdf" download class="btn btn-outline">&#8595; Download rental guide</a>
+          <span class="muted">PDF &middot; 2.4 MB</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-links">
+        <span class="logo">DriveEasy</span>
+        <a href="contact.html">Contact us</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Rental terms</a>
+        <a href="admin.html">Admin</a>
+      </div>
+      <p>&copy; 2026 DriveEasy</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="home.js"></script>
+
+</body>
+</html>

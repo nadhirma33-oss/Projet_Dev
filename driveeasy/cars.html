@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DriveEasy - Our cars</title>
+  <link rel="stylesheet" href="cars.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">DriveEasy</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="cars.html" class="active">Our cars</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" id="user-chip">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb">Home / Our cars</p>
+      <h1>Find your next ride</h1>
+      <p class="muted">From city errands to weekend escapes. Choose a car that fits your plans.</p>
+    </div>
+  </section>
+
+  <main class="container main">
+
+    <div class="recap">
+      <p id="recap-text"></p>
+      <a href="index.html" class="edit-link">Edit search</a>
+    </div>
+
+    <div class="cars-layout">
+
+      <aside class="filters">
+        <div class="filters-top">
+          <h3>Filters</h3>
+          <a href="cars.html" class="muted">Reset</a>
+        </div>
+
+        <form id="filters-form">
+          <div class="field">
+            <label for="type">Vehicle type</label>
+            <select id="type">
+              <option>All vehicle types</option>
+              <option>Economy</option>
+              <option>Compact</option>
+              <option>SUV</option>
+              <option>Electric</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="budget">Daily budget</label>
+            <select id="budget">
+              <option value="100">Up to $100 / day</option>
+              <option value="80">Up to $80 / day</option>
+              <option value="60">Up to $60 / day</option>
+              <option value="50">Up to $50 / day</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="transmission">Transmission</label>
+            <select id="transmission">
+              <option>Any transmission</option>
+              <option>Automatic</option>
+              <option>Manual</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Included features</label>
+            <label class="check"><input type="checkbox" id="check-ac"> Air conditioning</label>
+            <label class="check"><input type="checkbox" id="check-gps"> GPS navigation</label>
+            <label class="check"><input type="checkbox" id="check-child"> Child seat</label>
+          </div>
+
+          <button type="submit" class="btn btn-red btn-full">Apply filters</button>
+        </form>
+      </aside>
+
+      <section>
+        <div class="results-top">
+          <b id="count"></b>
+        </div>
+
+        <div class="cards" id="cars-list"></div>
+
+        <p class="results-note" id="note"></p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-links">
+        <span class="logo">DriveEasy</span>
+        <a href="contact.html">Contact us</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Rental terms</a>
+        <a href="admin.html">Admin</a>
+      </div>
+      <p>&copy; 2026 DriveEasy</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="cars.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DriveEasy - Contact us</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">DriveEasy</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="cars.html">Our cars</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="login.html" id="user-chip">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="contact-hero">
+    <div class="container">
+      <h1>Contact us</h1>
+      <p>A question about a booking, a long-term rental quote or a transfer? Our team answers 7 days a week.</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <section class="info-cards">
+
+      <div class="info-card">
+        <span class="icon red-tint">&#9742;</span>
+        <p class="info-label">Phone 24/7</p>
+        <p class="info-main">+216 00 000 000</p>
+        <p class="info-small">Calling from abroad: 00216 00 000 000</p>
+      </div>
+
+      <div class="info-card">
+        <span class="icon green-tint">&#128172;</span>
+        <p class="info-label">WhatsApp</p>
+        <p class="info-main">+216 00 000 000</p>
+        <p class="info-small">Fast reply, 7 days a week</p>
+      </div>
+
+      <div class="info-card">
+        <span class="icon red-tint">&#9993;</span>
+        <p class="info-label">Email</p>
+        <p class="info-main">booking@driveeasy.com</p>
+        <p class="info-small">Quotes and bookings</p>
+      </div>
+
+      <div class="info-card">
+        <span class="icon yellow-tint">&#128339;</span>
+        <p class="info-label">Branch opening hours</p>
+        <p class="hours"><span>Monday - Saturday</span><b>07h - 23h</b></p>
+        <p class="hours"><span>Sunday</span><b>09h - 14h</b></p>
+      </div>
+
+    </section>
+
+    <section class="contact-layout">
+
+      <div class="form-box">
+        <h2>Send us a message</h2>
+        <p class="muted form-sub">Reply by email, usually the same day.</p>
+
+        <form id="form-contact">
+          <div class="row three">
+            <div class="field">
+              <label for="title">Title</label>
+              <select id="title">
+                <option>-</option>
+                <option>Mr</option>
+                <option>Ms</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="first">First name *</label>
+              <input type="text" id="first">
+            </div>
+            <div class="field">
+              <label for="last">Last name *</label>
+              <input type="text" id="last">
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="email">Email *</label>
+              <input type="email" id="email" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone (WhatsApp preferred)</label>
+              <input type="tel" id="phone">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="country">Country of residence</label>
+            <select id="country">
+              <option>Tunisia</option>
+              <option>France</option>
+              <option>Germany</option>
+              <option>United Kingdom</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Your message *</label>
+            <textarea id="message" rows="5" placeholder="Dates, branch, vehicle type, question..."></textarea>
+          </div>
+
+          <p class="form-message" id="contact-message"></p>
+
+          <div class="form-bottom">
+            <span class="muted small">Your details are only used to reply to your request.</span>
+            <button type="submit" class="btn btn-yellow">Send message &rarr;</button>
+          </div>
+        </form>
+      </div>
+
+      <aside>
+        <div class="map-box">Map of our main branch</div>
+
+        <div class="side-card">
+          <h3>Main branch: Tunis</h3>
+          <p class="muted">Branches at Tunis-Carthage and Djerba airports, and in Tunis, La Marsa, Hammamet and Sousse.</p>
+          <a href="#" class="red-link">All our branches &rarr;</a>
+        </div>
+
+        <div class="side-card">
+          <p class="muted small"><b>DriveEasy</b><br>School project - fictional company</p>
+        </div>
+      </aside>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-links">
+        <span class="logo">DriveEasy</span>
+        <a href="contact.html">Contact us</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Rental terms</a>
+        <a href="admin.html">Admin</a>
+      </div>
+      <p>&copy; 2026 DriveEasy</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="contact.js"></script>
+
+</body>
+</html>

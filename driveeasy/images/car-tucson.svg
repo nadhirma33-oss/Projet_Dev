@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" role="img" aria-label="Grey SUV">
+  <ellipse cx="200" cy="162" rx="170" ry="8" fill="#000" opacity="0.12"/>
+  <path d="M28 125 L36 92 Q44 80 80 76 L115 46 Q130 34 165 34 L255 34 Q285 34 302 58 L325 82 Q368 86 374 104 L376 126 Q376 134 366 134 L36 134 Q26 134 28 125 Z" fill="#b8bec7" stroke="#000" stroke-opacity="0.25" stroke-width="2"/>
+  <path d="M115 78 L140 48 L200 48 L200 78 Z" fill="#cfe3f2"/>
+  <path d="M208 48 L255 48 Q272 50 284 66 L296 78 L208 78 Z" fill="#cfe3f2"/>
+  <circle cx="105" cy="134" r="28" fill="#1d232d"/><circle cx="105" cy="134" r="12" fill="#c9ced6"/>
+  <circle cx="300" cy="134" r="28" fill="#1d232d"/><circle cx="300" cy="134" r="12" fill="#c9ced6"/>
+</svg>
